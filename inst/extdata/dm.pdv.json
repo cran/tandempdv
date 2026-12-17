@@ -1,0 +1,12 @@
+{
+  "pdv": 1,
+  "dataset": {"name": "dm", "label": "Demographics"},
+  "variables": [
+    {"name": "STUDYID", "type": "char", "length": 8, "label": "Study Identifier", "format": null, "informat": null},
+    {"name": "USUBJID", "type": "char", "length": 12, "label": "Unique Subject Identifier", "format": null, "informat": null},
+    {"name": "AGE", "type": "num", "length": 8, "label": "Age", "format": "8.", "informat": null},
+    {"name": "SEX", "type": "char", "length": 1, "label": "Sex", "format": "$1.", "informat": null},
+    {"name": "HEIGHT", "type": "num", "length": 8, "label": "Height (cm)", "format": "8.1", "informat": "BEST12."},
+    {"name": "WEIGHT", "type": "num", "length": 4, "label": null, "format": null, "informat": null}
+  ]
+}

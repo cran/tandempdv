@@ -1,0 +1,11 @@
+{
+  "pdv": 1,
+  "dataset": {"name": "text", "label": "Edge \"cases\", ünïcode"},
+  "variables": [
+    {"name": "ID", "type": "num", "length": 8, "label": null, "format": null, "informat": null},
+    {"name": "TXT", "type": "char", "length": 20, "label": "Text with, comma", "format": "$CHAR20.", "informat": "$CHAR20."},
+    {"name": "U", "type": "char", "length": 12, "label": "日本語 label", "format": null, "informat": null},
+    {"name": "LEAD", "type": "char", "length": 6, "label": "tab\there\\back", "format": null, "informat": null},
+    {"name": "NUM", "type": "num", "length": 8, "label": "line\nbreak", "format": "BEST32.", "informat": null}
+  ]
+}

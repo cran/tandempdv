@@ -1,0 +1,25 @@
+Package: tandempdv
+Title: Keep 'SAS' Metadata Intact Between 'SAS', R and 'Python'
+Version: 0.1.3
+Authors@R: c(
+    person("Mehar Pratap", "Singh", , "meharpratap.singh@procogia.com", role = c("aut", "cre")),
+    person("ProCogia", role = c("cph", "fnd"))
+  )
+Description: Moves data sets between 'SAS', R and 'Python' as a CSV file plus a
+    JSON sidecar that keeps variable labels, formats, informats and lengths
+    and the data set label. Columns use the attribute names of 'haven', so data read
+    here can be written with 'haven', and data from 'haven' can be written here.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: jsonlite, stats, utils
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
+NeedsCompilation: no
+Packaged: 2026-11-22 21:35:52 UTC; Admin
+Author: Mehar Pratap Singh [aut, cre],
+  ProCogia [cph, fnd]
+Maintainer: Mehar Pratap Singh <meharpratap.singh@procogia.com>
+Repository: CRAN
+Date/Publication: 2026-12-17 13:00:06 UTC

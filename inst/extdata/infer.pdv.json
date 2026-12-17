@@ -1,0 +1,13 @@
+{
+  "pdv": 1,
+  "dataset": {"name": "infer", "label": null},
+  "variables": [
+    {"name": "C", "type": "char", "length": 10, "label": null, "format": null, "informat": null},
+    {"name": "I", "type": "num", "length": 8, "label": null, "format": null, "informat": null},
+    {"name": "D", "type": "num", "length": 8, "label": null, "format": null, "informat": null},
+    {"name": "L", "type": "num", "length": 8, "label": null, "format": null, "informat": null},
+    {"name": "DT", "type": "num", "length": 8, "label": null, "format": "DATE9.", "informat": null},
+    {"name": "TS", "type": "num", "length": 8, "label": null, "format": "DATETIME20.", "informat": null},
+    {"name": "TM", "type": "num", "length": 8, "label": null, "format": "TIME8.", "informat": null}
+  ]
+}

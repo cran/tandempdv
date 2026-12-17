@@ -1,0 +1,12 @@
+{
+  "pdv": 1,
+  "dataset": {"name": "adtte", "label": null},
+  "variables": [
+    {"name": "USUBJID", "type": "char", "length": 3, "label": null, "format": null, "informat": null},
+    {"name": "BRTHDT", "type": "num", "length": 8, "label": "Birth Date", "format": "DATE9.", "informat": "DATE9."},
+    {"name": "ADT", "type": "num", "length": 8, "label": "Analysis Date", "format": "E8601DA10.", "informat": null},
+    {"name": "ADTM", "type": "num", "length": 8, "label": "Analysis Datetime", "format": "DATETIME22.1", "informat": null},
+    {"name": "ATM", "type": "num", "length": 8, "label": "Analysis Time", "format": "TIME8.", "informat": null},
+    {"name": "ADY", "type": "num", "length": 8, "label": "Analysis Relative Day", "format": null, "informat": null}
+  ]
+}
